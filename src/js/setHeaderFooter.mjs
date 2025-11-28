@@ -17,18 +17,18 @@ function footerInfoTemplate(info){
   return `<section class="contact">
   <h3>Contact Info</h3>
   <h4>Mailing Address:</h4>
-  <div><p>${mailing.line1}<p>
-  <p>${mailing.city}, ${mailing.stateCode} ${mailing.postalCode}</p></div>
+  <div><p>Somewhere North of Virginia<p>
+  <p>Plymouth, MA</p></div>
   <h4>Phone:</h4>
-  <p>${voice}</p>
+  <p>Not invented yet, thank goodness</p>
   </section>`;
 }
 
 function parkInfoTemplate(info) {
-  return `<a href="/" class="hero-banner__title">${info.name}</a>
+  return `<a href="/" class="hero-banner__title">Plymouth</a>
   <p class="hero-banner__subtitle">
-    <span>${info.designation}</span>
-    <span>${info.states}</span>
+    <span>One of America's Colonies</span>
+    <span>MA</span>
   </p>`;
 }
 

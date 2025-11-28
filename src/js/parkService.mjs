@@ -205,6 +205,17 @@ const parkInfoLinks = [
   }
 ];
 
+export async function getVisitorCenterData(parkCode) {
+  const apiKey = import.meta.env.VITE_NPS_API_KEY;
+  const url = `https://developer.nps.gov/api/v1/visitorcenters?parkCode=${parkCode}&api_key=${apiKey}`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+  return data.data; 
+  
+}
+
+
 export function getParkInfoLinks(){
   return parkInfoLinks;
 }
